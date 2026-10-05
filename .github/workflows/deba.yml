@@ -1,0 +1,18 @@
+#This is the workflow name
+name: deba
+
+#runs on trigger
+on:
+  push:
+    branches: [main]
+
+    #these are jobs inside workflow
+jobs:
+
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: say hello to users
+        run: echo "Hello Dosto"
+      - name: say hello to username
+        run: echo "Hello $USER"
